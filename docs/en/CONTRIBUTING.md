@@ -20,6 +20,8 @@ See the [README](README.md) for setup and test commands. Use the [issue forms](h
 
 List the checks you ran. For browser changes, include the test scenario and its results. Explain skipped checks when they affect acceptance.
 
+Fix shared states and styling in the component that renders them. Account for all standard entry points and independently shipped builds. Test transitions on a slow connection, including the handoff from the host shell to the widget. Apply product-specific styling through theme settings.
+
 ## AI-assisted changes
 
 Disclose substantial AI-assisted additions or rewrites in the pull request. Identify the affected module and the checks you ran. As the author, personally review the entire diff, including tests and configuration. Verify correctness, security, licensing, error handling, and compatibility. You are responsible for the changes and should be able to explain them during review. Changes with significant consequences require human review under the project’s usual rules.
