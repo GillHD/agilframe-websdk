@@ -15,7 +15,7 @@ AgilFrame components for embedding calls in browser applications. Choose the rea
 | [Web Component](agil/websdk/embed/README.md) | The `<agil-call>` element for embedding a call in an iframe |
 | [Demo](agil/websdk/demo/) | Call, livestream, and custom-interface example pages |
 
-This repository includes the versions of the shared contracts and Wiki renderer required for a standalone build. [Original component revision](https://github.com/GillHD/agilframe-core/commit/e49af79496ed8d4e200f520e2f7dd162bf789a7d)
+The `agil/core` directory supplies shared contracts and Wiki rendering code for the demo build. Deploy the server from the separate AgilFrame Core repository. [Repository layout](docs/repository-layout.en.md)
 
 ## Build and test
 
