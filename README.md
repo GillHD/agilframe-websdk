@@ -1,10 +1,12 @@
 # AgilFrame Web SDK
 
-**Русский** · [English](README.en.md)
+**Русский** · [English](docs/en/README.md)
 
 Веб-компоненты AgilFrame для встраивания звонков в браузерное приложение. Выберите готовый интерфейс, подключите SDK к своему сценарию или вставьте веб-компонент в HTML.
 
 [Общий проект](https://github.com/GillHD/agilframe) · [AgilFrame Core](https://github.com/GillHD/agilframe-core) · [Пример встраивания](https://github.com/GillHD/agilframe-examples)
+
+[Каталог примеров внедрения](https://github.com/GillHD/agilframe-examples/blob/main/docs/README.md)
 
 ## Компоненты
 

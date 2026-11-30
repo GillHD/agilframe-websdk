@@ -1,21 +1,23 @@
 # AgilFrame Web SDK
 
-[Русский](README.md) · **English**
+[Русский](../../README.md) · **English**
 
 AgilFrame components for embedding calls in browser applications. Choose the ready-made call interface, integrate the SDK into your own workflow, or add the Web Component to your HTML.
 
 [Project overview](https://github.com/GillHD/agilframe) · [AgilFrame Core](https://github.com/GillHD/agilframe-core) · [Embedding example](https://github.com/GillHD/agilframe-examples)
 
+[Integration examples catalog (Russian)](https://github.com/GillHD/agilframe-examples/blob/main/docs/README.md)
+
 ## Components
 
 | Component | Purpose |
 | --- | --- |
-| [Call widget](agil/websdk/widget/README.en.md) | Call interface, media engine, and device controls |
-| [SDK](agil/websdk/sdk/README.en.md) | The `AGILCalls` JavaScript API and an ESM build for web applications |
-| [Web Component](agil/websdk/embed/README.md) | The `<agil-call>` element for embedding a call in an iframe |
-| [Demo](agil/websdk/demo/) | Call, livestream, and custom-interface example pages |
+| [Call widget](../../agil/websdk/widget/README.en.md) | Call interface, media engine, and device controls |
+| [SDK](../../agil/websdk/sdk/README.en.md) | The `AGILCalls` JavaScript API and an ESM build for web applications |
+| [Web Component](../../agil/websdk/embed/README.md) | The `<agil-call>` element for embedding a call in an iframe |
+| [Demo](../../agil/websdk/demo/) | Call, livestream, and custom-interface example pages |
 
-The `agil/core` directory supplies shared contracts and Wiki rendering code for the demo build. Deploy the server from the separate AgilFrame Core repository. [Repository layout](docs/repository-layout.en.md)
+The `agil/core` directory supplies shared contracts and Wiki rendering code for the demo build. Deploy the server from the separate AgilFrame Core repository. [Repository layout](../repository-layout.en.md)
 
 ## Build and test
 
@@ -32,4 +34,4 @@ For interactive testing, start Core and run `npm run dev`. The demo is available
 
 ## Contributing and license
 
-[Contributing](CONTRIBUTING.en.md) · [Security](SECURITY.en.md) · [License](LICENSE) · [Notices](NOTICE)
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [License](../../LICENSE) · [Notices](../../NOTICE)
