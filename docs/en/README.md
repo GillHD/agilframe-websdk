@@ -21,7 +21,7 @@ The `agil/core` directory supplies shared contracts and Wiki rendering code for 
 
 ## Build and test
 
-Install Node.js 22 or later. Run these commands from the repository root.
+Install Node.js 22.12 or later. Run these commands from the repository root.
 
 ```sh
 npm ci

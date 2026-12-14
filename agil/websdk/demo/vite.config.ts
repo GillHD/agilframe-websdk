@@ -43,7 +43,7 @@ export default defineConfig({
   build: {
     target: 'es2022',
     sourcemap: false,
-    rollupOptions: {
+    rolldownOptions: {
       output: {
         entryFileNames: (entry) => entry.name === 'wiki-render' ? 'wiki/render.js' : 'assets/[name]-[hash].js',
       },

@@ -38,7 +38,7 @@ export default defineConfig({
       fileName: () => 'agil-calls-widget.js',
       cssFileName: 'agil-calls-widget',
     },
-    rollupOptions: {
+    rolldownOptions: {
       // The lazy collaboration chunk statically imports shared helpers (`h`,
       // icons, protocol constants) from this entry. `allow-extension` keeps the
       // entry chunk as the module that other chunks import instead of Rollup
@@ -51,7 +51,6 @@ export default defineConfig({
       output: {
         // `livekit-client` is loaded lazily by `call/sfu-engine.ts`; keeping the
         // dynamic import as its own chunk means mesh-only rooms never download it.
-        inlineDynamicImports: false,
         // Other lazy chunks (the whiteboard/annotation surface) go to a
         // subdirectory so the SFU QA bundle check keeps identifying the LiveKit
         // chunk by its `agil-livekit-*` name.

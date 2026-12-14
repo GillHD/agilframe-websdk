@@ -6,6 +6,10 @@ export function resolve(specifier, context, nextResolve) {
       shortCircuit: true,
     };
   }
+  if (specifier.endsWith('?no-inline')) {
+    const url = new URL(specifier, context.parentURL).href;
+    return { url: 'data:text/javascript,' + encodeURIComponent('export default ' + JSON.stringify(url)), shortCircuit: true };
+  }
   // Vite handles CSS imports in builds; Node tests only need a side-effect-free
   // module (the headless path never touches styles).
   if (specifier.endsWith('.css') || specifier.includes('.css?')) {

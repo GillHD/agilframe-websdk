@@ -18,7 +18,6 @@ export default defineConfig({
   build: {
     target: 'es2022',
     sourcemap: true,
-    minify: 'esbuild',
     copyPublicDir: false,
     lib: {
       entry: resolve(rootDir, 'src/index.ts'),
@@ -26,13 +25,6 @@ export default defineConfig({
       formats: ['es', 'iife'],
       fileName: (format) =>
         format === 'es' ? 'agil-call-embed.js' : 'agil-call-embed.iife.js',
-    },
-    rollupOptions: {
-      output: {
-        // Rollup's ESM output keeps readable whitespace even with esbuild
-        // minification; compact keeps both artifacts the same minimal size.
-        compact: true,
-      },
     },
   },
 });

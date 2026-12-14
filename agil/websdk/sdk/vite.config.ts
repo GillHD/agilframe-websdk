@@ -11,6 +11,7 @@ const rootDir = fileURLToPath(new URL('.', import.meta.url));
  *    (widget + protocol + zod + injected CSS).
  */
 export default defineConfig({
+  base: './',
   resolve: {
     alias: {
       '@agil/protocol': resolve(rootDir, '../../core/packages/protocol/src/index.ts'),
@@ -28,9 +29,9 @@ export default defineConfig({
       fileName: (format) => (format === 'es' ? 'agil-calls-sdk.js' : 'agil-calls.js'),
       cssFileName: 'agil-calls',
     },
-    rollupOptions: {
+    rolldownOptions: {
       output: {
-        inlineDynamicImports: true,
+        codeSplitting: false,
         extend: true,
       },
     },
