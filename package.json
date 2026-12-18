@@ -23,7 +23,7 @@
     "dev": "npm run dev -w @agil/demo"
   },
   "devDependencies": {
-    "@types/node": "^22.15.0",
+    "@types/node": "^26.6.12",
     "@types/ws": "^8.18.0",
     "puppeteer-core": "^25.17.0",
     "tsx": "^4.19.0",
